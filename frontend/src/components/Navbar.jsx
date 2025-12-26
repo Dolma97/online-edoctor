@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useContext, useState } from 'react'
 //import {assets} from '../assets/assets'
 import image from '../assets/assets/image.png'
 //import { NavLink } from 'react-router-dom'
@@ -10,14 +10,22 @@ import { PiSignOutBold } from "react-icons/pi";
 
 import { FaAlignJustify } from "react-icons/fa";
 import { FaChevronUp } from "react-icons/fa6";
+import { AppContext } from '../context/AppContext'
 
 const Navbar = () => {
 
 
     const navigate = useNavigate(); //for login
 
+    const {token,setToken, userData} = useContext(AppContext)
+
     const [showMenu, setShowMenu] = useState(false)
-    const [token, setToken] = useState(true)
+
+    const logout = () => {
+      setToken(false)
+      localStorage.removeItem('token')
+    }
+    
 
 
   return (
@@ -44,14 +52,14 @@ const Navbar = () => {
 
         <div className='flex items-center gap-4'>
           {
-            token
+            token && userData
             ?<div className='flex item-center gap-2 cursor-pointer group relative'>
-              <img className='w-8 rounded-full' src={profile} alt="" />
+              <img className='w-8 rounded-full' src={userData.image} alt="" />
               <div className='absolute top-0 right-0 pt-14 text-base font-medium text-gray-600 z-20 hidden group-hover:block'>
                   <div className='min-w-48 bg-stone-100 rounded flex flex-col gap-4 p-4'>
                     <p onClick={()=>navigate('/my-profile')} className='hover:text-black cursor pointer'>My Profile</p>
                     <p  onClick={()=>navigate('my-appointments')} className='hover:text-black cursor pointer'>My Appointments</p>
-                    <p  onClick={()=>setToken(false)}className='hover:text-black cursor pointer'>Sign out</p>
+                    <p  onClick={logout}className='hover:text-black cursor pointer'>Sign out</p>
                   </div>
               </div>
             </div>

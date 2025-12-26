@@ -44,7 +44,11 @@ export const doctors =[
         degree: 'MBBS',
         experience: '35 years',
         about: 'gjshgkjhsjhgurh',
-        fees:60
+        fees:60,
+        address: {
+            line1: 'Pokhara',
+            line2: 'Kathmandu'
+        }
 
     },
     {
@@ -55,7 +59,11 @@ export const doctors =[
         degree: 'MBBS',
         experience: '35 years',
         about: 'gjshgkjhsjhgurh',
-        fees:60
+        fees:60,
+        address: {
+            line1: 'Pokhara',
+            line2: 'Kathmandu'
+        }
 
     },
     {
@@ -66,7 +74,11 @@ export const doctors =[
         degree: 'MBBS',
         experience: '35 years',
         about: 'gjshgkjhsjhgurh',
-        fees:60
+        fees:60,
+        address: {
+            line1: 'Pokhara',
+            line2: 'Kathmandu'
+        }
 
     },
     {
@@ -77,7 +89,11 @@ export const doctors =[
         degree: 'MBBS',
         experience: '35 years',
         about: 'gjshgkjhsjhgurh',
-        fees:60
+        fees:60,
+        address: {
+            line1: 'Pokhara',
+            line2: 'Kathmandu'
+        }
 
     },
     {
@@ -88,7 +104,11 @@ export const doctors =[
         degree: 'MBBS',
         experience: '35 years',
         about: 'gjshgkjhsjhgurh',
-        fees:60
+        fees:60,
+        address: {
+            line1: 'Pokhara',
+            line2: 'Kathmandu'
+        }
 
     },
     {
@@ -99,7 +119,11 @@ export const doctors =[
         degree: 'MBBS',
         experience: '35 years',
         about: 'gjshgkjhsjhgurh',
-        fees:60
+        fees:60,
+        address: {
+            line1: 'Pokhara',
+            line2: 'Kathmandu'
+        }
 
     }
 
